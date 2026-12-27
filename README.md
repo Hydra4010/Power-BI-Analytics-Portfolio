@@ -1,51 +1,43 @@
-
 # 📊 Power BI Analytics Portfolio
 
-Welcome to my Power BI Analytics Portfolio!
+A collection of interactive dashboards built with **Microsoft Power BI**, focused on turning business data into clear visual insights.
 
-This repository showcases my work in data analytics,
-business intelligence, data visualization, and
-interactive dashboard development using Microsoft Power BI.
+## 📁 Dashboard Projects
 
-## 📁 Projects
+### 1. Customer Churn Analysis
 
-### 1. Customer Analytics Dashboard
+An interactive dashboard for exploring customer churn and understanding patterns in customer retention.
 
-- Power BI interactive dashboard
-- Customer data analysis
-- Business performance visualization
+**File:** `Customer-Churn-Analysis.pbix`
 
-**Dashboard file:** `Customer-Churn-Analysis.pbix`
+### 2. Mobile Sales & Employee Analytics
 
-### 2. Sales & Business Analytics Dashboard
+A Power BI report containing dashboards for exploring mobile sales performance and employee-related metrics.
 
-- Sales performance analysis
-- Business metrics visualization
-- Interactive reporting
+**File:** `Sales-and-Employee-Analytics.pbix`
 
-**Dashboard file:** `Sales-and-Employee-Analytics.pbix`
-
-## 🛠 Tools & Technologies
+## 🧰 Tools
 
 - Microsoft Power BI
-- Power Query
-- DAX
-- Data Cleaning
-- Data Transformation
-- Data Visualization
-- Business Intelligence
+- Data visualization
+- Business intelligence
+- Dashboard development
 
-## 🎯 Skills Demonstrated
+## 📌 Repository Contents
 
-- Data Analysis
-- Dashboard Development
-- KPI Monitoring
-- Interactive Data Visualization
-- Business Insights
+```text
+Power-BI-Analytics-Portfolio/
+├── Customer-Churn-Analysis.pbix
+├── Sales-and-Employee-Analytics.pbix
+├── screenshots/
+│   └── dashboard-preview.png
+└── README.md
+```
+
+> Dashboard files can be downloaded and opened in Power BI Desktop. Preview screenshots will help visitors explore the reports without downloading the PBIX files.
 
 ## 👨‍💻 Author
 
 **Chauhan Jaysinh**
 
-- GitHub: https://github.com/Hydra4010
-
+- GitHub: [@Hydra4010](https://github.com/Hydra4010)
