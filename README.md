@@ -1,12 +1,27 @@
 # 📊 Power BI Analytics Portfolio
 
-A collection of interactive dashboards developed using **Microsoft Power BI**, showcasing data analysis, business intelligence, and visual storytelling.
+A collection of interactive dashboards developed using **Microsoft Power BI**, showcasing data analysis, business intelligence, KPI reporting, and visual storytelling.
 
 ## 📁 Dashboard Projects
 
 ### 1. Customer Churn Analysis
 
-Explore customer churn and retention patterns through an interactive report.
+**Objective:** Explore customer retention and churn patterns, and compare churn across customer groups.
+
+**Key KPIs shown in the dashboard:**
+- Total customers: **7,043**
+- Churned customers: **1,869**
+- Active customers: **5,174**
+- Churn rate: **0.27** (as displayed in the report)
+
+**Analysis included:**
+- Churn by contract type
+- Customer tenure groups and churn-risk categories
+- Monthly charges compared with churn risk
+- Churn distribution across tenure groups
+- Customer distribution by internet service and contract type
+
+**Interactive filters:** Internet service, contract type, tenure group, and payment method.
 
 **[Open / download Customer Churn PBIX](./Customer_Churn_Analysis.pbix)**
 
@@ -14,21 +29,55 @@ Explore customer churn and retention patterns through an interactive report.
 
 ---
 
-### 2. Sales Analytics
+### 2. Mobile Sales Analytics
 
-Explore sales data and performance through an interactive dashboard.
+**Objective:** Present an overview of mobile sales performance and allow users to explore results across different sales dimensions.
+
+**Key KPIs shown in the dashboard:**
+- Total sales: **769.20M**
+- Total quantity: **19K**
+- Transactions: **4K**
+- Average: **40.11K**
+
+**Analysis included:**
+- Brand-wise sales and quantity
+- Sales by city
+- Sales by day
+- Sales by payment method
+- Transactions by customer rating
+- Quantity by year
+- Sales by mobile model
+
+**Interactive filters:** Month, mobile model, and payment method.
 
 **[Open / download Sales & Employee Analytics PBIX](./Sales_and_Employee_Analytics.pbix)**
 
-![Sales Analytics Dashboard](screenshots/sales_analytics.png)
+![Mobile Sales Analytics Dashboard](screenshots/sales_analytics.png)
 
 ---
 
 ### 3. Employee Analytics
 
-Explore employee-related metrics through a dedicated dashboard page in the Sales & Employee Analytics report.
+**Objective:** Provide an overview of employee-related metrics and explore workforce counts across time and demographic dimensions.
+
+**Key KPIs shown in the dashboard:**
+- Total employees: **100**
+- Average age: **43.09**
+- Average performance: **2.75**
+- Average salary: **1.17M**
+
+**Analysis included:**
+- Employee counts by year and month
+- Employee counts by day of the week
+- Age distribution
+- Employee counts across years
+- Summary table showing employee counts by year and month
+
+**Interactive filter:** Year and related date fields.
 
 ![Employee Analytics Dashboard](screenshots/employe_analytics.png)
+
+---
 
 ## 🧰 Tools & Skills
 
@@ -37,6 +86,7 @@ Explore employee-related metrics through a dedicated dashboard page in the Sales
 - Business intelligence
 - Interactive dashboard development
 - KPI reporting
+- Data exploration and comparison
 
 ## 📂 Repository Structure
 
@@ -51,7 +101,7 @@ Power-BI-Analytics-Portfolio/
 └── README.md
 ```
 
-To explore the reports interactively, download the relevant `.pbix` file and open it using **Power BI Desktop**. Screenshots above provide a quick preview of the dashboards.
+To explore the reports interactively, download the relevant `.pbix` file and open it using **Power BI Desktop**. The KPI values listed above reflect the dashboard preview and may change when interactive filters are applied.
 
 ## 👨‍💻 Author
 
