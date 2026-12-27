@@ -6,35 +6,34 @@ A collection of interactive dashboards built with **Microsoft Power BI**, focuse
 
 ### 1. Customer Churn Analysis
 
-An interactive dashboard for exploring customer churn and understanding patterns in customer retention.
+An interactive dashboard for exploring customer churn and customer-retention patterns.
 
-**File:** `Customer-Churn-Analysis.pbix`
+**[Open / download the PBIX file](./Customer_Churn_Analysis.pbix)**
 
-### 2. Mobile Sales & Employee Analytics
+### 2. Sales & Employee Analytics
 
-A Power BI report containing dashboards for exploring mobile sales performance and employee-related metrics.
+A Power BI report containing sales and employee analytics.
 
-**File:** `Sales-and-Employee-Analytics.pbix`
+**[Open / download the PBIX file](./Sales_and_Employee_Analytics.pbix)**
 
-## 🧰 Tools
+## 🧰 Tools & Skills
 
 - Microsoft Power BI
-- Data visualization
+- Data analysis and visualization
 - Business intelligence
-- Dashboard development
+- Interactive dashboard development
+- KPI reporting
 
 ## 📌 Repository Contents
 
 ```text
 Power-BI-Analytics-Portfolio/
-├── Customer-Churn-Analysis.pbix
-├── Sales-and-Employee-Analytics.pbix
-├── screenshots/
-│   └── dashboard-preview.png
+├── Customer_Churn_Analysis.pbix
+├── Sales_and_Employee_Analytics.pbix
 └── README.md
 ```
 
-> Dashboard files can be downloaded and opened in Power BI Desktop. Preview screenshots will help visitors explore the reports without downloading the PBIX files.
+Download a PBIX file and open it using **Power BI Desktop**. Dashboard preview images will be added here so visitors can quickly see the reports.
 
 ## 👨‍💻 Author
 
